@@ -35,20 +35,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇫🇷 法国 (France) 04 (家宽) - xiaohe
-  type: vless
-  server: 185.126.66.96
-  port: 24450
-  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 84-38-184-32.sslip.io
-  network: ws
-  ws-opts:
-    path: /region-2
-    headers:
-      Host: 84-38-184-32.sslip.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,7 +43,6 @@ proxy-groups:
   - 🇱🇺 LU 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
-  - 🇫🇷 法国 (France) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,6 +51,5 @@ proxy-groups:
   - 🇱🇺 LU 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
-  - 🇫🇷 法国 (France) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
